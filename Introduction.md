@@ -1,7 +1,5 @@
 ## Introduction
 
-Opinionated Java wrapper for allegro.pl REST API created to practice my documentation and Java skills and fill specific use cases in my other projects.
-
 All requests use Apache HttpClient: https://hc.apache.org/httpcomponents-client-ga/
 
 It's included in the library and you'll have to provide it to execute queries
